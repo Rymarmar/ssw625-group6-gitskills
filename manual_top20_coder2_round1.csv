@@ -1,0 +1,21 @@
+id,group,name,Q1,Q2,Q3,notes
+1,F: full-dataset top-20,frontend-design,general,frontend,multi-agent install,Reusable advice on building visually polished interfaces. It appears in many kinds of agent configuration folders (621 copies).
+2,F: full-dataset top-20,verification-before-completion,general,testing,collection/mirror,The emphasis is on running verification commands and checking real results; I counted that as testing. The distribution is heavily bundled (634 large-repository copies).
+3,F: full-dataset top-20,webapp-testing,general,testing,collection/mirror,"The actual workflow uses Playwright for browser testing, even though screenshots are also created. 653 copies are in large skill repositories."
+4,F: full-dataset top-20,pdf,general,docs,collection/mirror,PDF processing is a documentation task. The 946 copies in large skill repositories suggest collection/mirror placement.
+5,F: full-dataset top-20,systematic-debugging,general,testing,collection/mirror,"Applies a repeatable debugging procedure, rather than prescribing one project's files. 458/885 copies reside in large skills repositories."
+6,F: full-dataset top-20,receiving-code-review,general,testing,collection/mirror,"This is code review and technical checking, which the codebook explicitly puts under testing. Large repositories hold 450 copies."
+7,F: full-dataset top-20,fastapi,general,backend,multi-agent install,"The examples are for FastAPI backend development, but not one specific repo. 608/617 copies are in agent folders."
+8,F: full-dataset top-20,test-driven-development,general,testing,collection/mirror,TDD is a development method centered on automated tests. There are 420 copies in repositories with 50+ skills.
+9,F: full-dataset top-20,pptx,general,docs,collection/mirror,"The purpose is to handle slide decks and presentations, classified as docs. Bundled copies (363) are the main numerical signal."
+10,F: full-dataset top-20,mcp-builder,general,agent-meta,collection/mirror,The tools are designed to let LLM agents use services; I focused on agent infrastructure and chose agent-meta. Large skill collections lead (388 copies).
+11,F: full-dataset top-20,xlsx,general,docs,collection/mirror,"Covers spreadsheets in many contexts, but the primary deliverable is an office file. The 398 bundled copies suggest collection/mirror."
+12,F: full-dataset top-20,canvas-design,general,other,collection/mirror,"This is art and poster creation, not a UI implementation. 478 copies are in large skill repositories."
+13,F: full-dataset top-20,skill-creator,general,agent-meta,multi-agent install,It provides a workflow for writing and evaluating agent skills. Agent config directories span many systems and contain 251 copies; Q3 is close.
+14,F: full-dataset top-20,pdf,general,docs,collection/mirror,"The text describes generic PDF workflows, not project instructions. The largest named group is large-repository copies (313)."
+15,F: full-dataset top-20,docx,general,docs,collection/mirror,General DOCX creation and editing. 317/598 copies are in larger skill bundles.
+16,F: full-dataset top-20,slack-gif-creator,general,other,collection/mirror,Slack-specific output does not make it project-specific; the skill is still reusable. Large repositories contain 383 copies.
+17,F: full-dataset top-20,algorithmic-art,general,other,collection/mirror,Produces generative visuals via p5.js; I used other because art is the end goal. 352 copies are found in large skill bundles.
+18,F: full-dataset top-20,xlsx,general,data-ml,collection/mirror,"This version stresses spreadsheet data analysis, calculations and visualizations, so I selected data-ml over docs. Most copies (425) occur in large skill collections."
+19,F: full-dataset top-20,dispatching-parallel-agents,general,agent-meta,independent adoption,"Although it manages agents, copies are spread across 411 owners and no single placement type is dominant; I chose independent adoption."
+20,F: full-dataset top-20,grill-me,general,agent-meta,multi-agent install,"The skill configures how an agent interviews users. Agent-specific folders (197 copies) exceed large skill repositories (96), favoring multi-agent install."
