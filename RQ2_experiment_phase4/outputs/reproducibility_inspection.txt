@@ -1,0 +1,9 @@
+PHASE 3 REQUIREMENTS
+duckdb
+tiktoken
+
+DATASET MANIFEST FIELDS
+Manifest keys:
+- fingerprint
+- parquet_files
+- pipeline

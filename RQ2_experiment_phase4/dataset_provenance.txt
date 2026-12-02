@@ -1,0 +1,29 @@
+RQ2 PHASE 4 DATASET PROVENANCE
+
+Dataset: mvaccargiu/gitskills
+Source: https://huggingface.co/datasets/mvaccargiu/gitskills
+
+Dataset revision used:
+ebab17454a7c236f8f26b183567f1a126f42e3f8
+
+Revision source:
+Local Hugging Face cache reference, following a one-time download.
+
+Local data location:
+data/artifacts/part-*.parquet
+
+Parquet files: 31
+File occurrences: 3,797,117
+Distinct contents: 1,877,981
+
+Phase 3 pipeline:
+2026-11-phase3-full-v1
+
+Local manifest fingerprint:
+2a3e89cd45fbec73fd75e64b96d795e0879938bd3e874542e1db200a67c1eda7
+
+Phase 4 input:
+RQ2_experiment_phase4/outputs/metrics_per_content.parquet
+
+Python version: 3.10.18
+Dependencies: See RQ2_experiment_phase4/requirements.txt

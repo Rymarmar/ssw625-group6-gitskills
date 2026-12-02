@@ -1,0 +1,11 @@
+test_cliffs_delta_negative (test_statistical_analysis.TestStatisticalAnalysis) ... ok
+test_cliffs_delta_positive (test_statistical_analysis.TestStatisticalAnalysis) ... ok
+test_cliffs_delta_with_ties (test_statistical_analysis.TestStatisticalAnalysis) ... ok
+test_figure_files (test_statistical_analysis.TestStatisticalAnalysis) ... ok
+test_saved_results (test_statistical_analysis.TestStatisticalAnalysis) ... ok
+test_weighted_summary (test_statistical_analysis.TestStatisticalAnalysis) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.003s
+
+OK

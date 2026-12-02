@@ -1,0 +1,35 @@
+{
+  "method": "Stratified nonparametric bootstrap of distinct content hashes",
+  "bootstrap_samples": 400,
+  "random_seed": 625,
+  "confidence_level": 0.95,
+  "assumption": "Distinct contents are sampled independently within each reuse group. Related contents may violate this assumption.",
+  "tokens": {
+    "single_contents": 1571893,
+    "reused_contents": 306088,
+    "cliffs_delta": 0.03288042905581417,
+    "cliffs_delta_ci95": [
+      0.030708682134757383,
+      0.03523459657778054
+    ],
+    "median_difference": 51.0,
+    "median_difference_ci95": [
+      44.975,
+      58.0
+    ]
+  },
+  "headings": {
+    "single_contents": 1571893,
+    "reused_contents": 306088,
+    "cliffs_delta": 0.14091856648160656,
+    "cliffs_delta_ci95": [
+      0.13889817100160995,
+      0.14301032322831794
+    ],
+    "median_difference": 1.0,
+    "median_difference_ci95": [
+      1.0,
+      1.0
+    ]
+  }
+}

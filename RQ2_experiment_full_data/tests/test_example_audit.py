@@ -1,9 +1,5 @@
 """Unit tests for audit-only utilities. Run with unittest discovery."""
 import unittest
-import sys
-from pathlib import Path
-
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from rq2_example_audit import audit_text, eligible_blocks, exact_repeat_pairs, normalize_block
 

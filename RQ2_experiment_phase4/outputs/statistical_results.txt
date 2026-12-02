@@ -1,0 +1,25 @@
+
+ANALYZING TOKENS
+Cliff's delta: 0.03288
+Single median: 1206.0
+Reused median: 1257.0
+Single mean: 1815.65
+Reused mean: 1888.47
+Single P25-P75: 541 2258
+Reused P25-P75: 563 2413
+Occurrence-weighted medians: 1213.0 1507.0
+Repository-weighted medians: 1206.0 1490.0
+
+ANALYZING HEADINGS
+Cliff's delta: 0.140919
+Single median: 11.0
+Reused median: 12.0
+Single mean: 13.36
+Reused mean: 15.59
+Single P25-P75: 6 17
+Reused P25-P75: 8 20
+Occurrence-weighted medians: 11.0 14.0
+Repository-weighted medians: 11.0 14.0
+
+Analysis completed.
+Results saved to: /Users/Rifat/ssw625_project/RQ2_experiment_phase4/outputs/statistical_results.json

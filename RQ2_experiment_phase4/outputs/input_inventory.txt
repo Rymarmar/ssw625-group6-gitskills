@@ -1,0 +1,8 @@
+PHASE 4 INPUT CHECK
+Parquet parts: 31
+Saved metric parts: 31
+Reuse database exists: True
+Missing metric parts: []
+Unexpected metric parts: []
+Files with unexpected columns: []
+STATUS: Input files are ready.

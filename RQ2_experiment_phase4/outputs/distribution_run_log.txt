@@ -1,0 +1,6 @@
+Preparing tokens distribution...
+Saved: figures/rq2_tokens_distributions.png
+Preparing headings distribution...
+Saved: figures/rq2_headings_distributions.png
+Saved: outputs/distribution_figure_notes.txt
+STATUS: Distribution figures completed.

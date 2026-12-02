@@ -1,0 +1,64 @@
+RQ2 PHASE 4: DISTRIBUTION FIGURE NOTES
+
+Both figures use empirical cumulative distributions (ECDFs).
+At a given x-value, the curve shows the proportion of
+weighted observations at or below that value.
+
+The x-axis uses a symmetric-log scale: small values are
+shown linearly, while larger values are compressed.
+
+The three panels use the same underlying unique contents
+but apply different counting methods.
+
+TOKENS
+
+Unique contents:
+  Single median: 1206.0
+  Cross-repository median: 1257.0
+  Median difference: 51.0
+  Single weighted count: 1571893
+  Cross-repository weighted count: 306088
+
+File occurrences:
+  Single median: 1213.0
+  Cross-repository median: 1507.0
+  Median difference: 294.0
+  Single weighted count: 1712051
+  Cross-repository weighted count: 2085066
+
+Repository presences:
+  Single median: 1206.0
+  Cross-repository median: 1490.0
+  Median difference: 284.0
+  Single weighted count: 1571893
+  Cross-repository weighted count: 1555249
+
+HEADINGS
+
+Unique contents:
+  Single median: 11.0
+  Cross-repository median: 12.0
+  Median difference: 1.0
+  Single weighted count: 1571893
+  Cross-repository weighted count: 306088
+
+File occurrences:
+  Single median: 11.0
+  Cross-repository median: 14.0
+  Median difference: 3.0
+  Single weighted count: 1712051
+  Cross-repository weighted count: 2085066
+
+Repository presences:
+  Single median: 11.0
+  Cross-repository median: 14.0
+  Median difference: 3.0
+  Single weighted count: 1571893
+  Cross-repository weighted count: 1555249
+
+INTERPRETATION LIMITATIONS
+
+Repository weights count distinct repository presences.
+Occurrence weights count recorded file occurrences.
+These do not measure actual AI-agent loading frequency.
+Differences in weighted medians do not establish causation.

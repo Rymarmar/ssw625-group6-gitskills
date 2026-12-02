@@ -1,6 +1,6 @@
 {
   "description": "Unreviewed textual evidence; do not call these verified TP/FP/FN.",
-  "source_parquet": "/Users/Rifat/ssw625_project/data/artifacts/part-00000.parquet",
+  "source_parquet": "data/artifacts/part-00000.parquet",
   "comparison": "Exploratory raw splitter versus corrected Phase 3 parser",
   "candidate_hashes": [
     "0c021c5af83e78e5b4d4b25da0c5558eb0f7f904",

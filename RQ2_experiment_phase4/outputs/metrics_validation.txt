@@ -1,0 +1,9 @@
+Combining Phase 3 measurements...
+Checking combined measurements...
+Contents: 1,877,981
+Unique hashes: 1,877,981
+File occurrences: 3,797,117
+Cross-repository contents: 306,088
+Missing measurements: 0
+STATUS: Phase 4 measurement table is ready.
+Saved to: RQ2_experiment_phase4/outputs/metrics_per_content.parquet

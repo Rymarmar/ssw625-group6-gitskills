@@ -1,0 +1,13 @@
+PYTHON VERSION
+3.10.18
+
+PACKAGE VERSIONS
+duckdb==1.5.6
+tiktoken==0.14.0
+numpy==1.26.4
+matplotlib==3.10.7
+
+DATASET MANIFEST
+Fingerprint: 2a3e89cd45fbec73fd75e64b96d795e0879938bd3e874542e1db200a67c1eda7
+Pipeline: 2026-11-phase3-full-v1
+Parquet files recorded: 31

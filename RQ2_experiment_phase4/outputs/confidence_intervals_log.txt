@@ -1,0 +1,23 @@
+
+Analyzing tokens...
+  Completed 100 of 400 samples
+  Completed 200 of 400 samples
+  Completed 300 of 400 samples
+  Completed 400 of 400 samples
+Cliff's delta: 0.03288042905581417
+Cliff's delta 95% CI: [0.030708682134757383, 0.03523459657778054]
+Median difference: 51.0
+Median difference 95% CI: [44.975, 58.0]
+
+Analyzing headings...
+  Completed 100 of 400 samples
+  Completed 200 of 400 samples
+  Completed 300 of 400 samples
+  Completed 400 of 400 samples
+Cliff's delta: 0.14091856648160656
+Cliff's delta 95% CI: [0.13889817100160995, 0.14301032322831794]
+Median difference: 1.0
+Median difference 95% CI: [1.0, 1.0]
+
+STATUS: Confidence interval analysis completed.
+Saved to: /Users/Rifat/ssw625_project/RQ2_experiment_phase4/outputs/confidence_intervals.json

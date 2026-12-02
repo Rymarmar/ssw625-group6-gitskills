@@ -1,0 +1,146 @@
+{
+  "tokens": {
+    "cliffs_delta_reused_vs_single": 0.03288042905581417,
+    "content_weighted": {
+      "single": {
+        "n": 1571893,
+        "mean": 1815.6511378319008,
+        "median": 1206.0,
+        "p10": 234,
+        "p25": 541,
+        "p75": 2258,
+        "p90": 3849,
+        "p99": 10936
+      },
+      "reused": {
+        "n": 306088,
+        "mean": 1888.466127388202,
+        "median": 1257.0,
+        "p10": 293,
+        "p25": 563,
+        "p75": 2413,
+        "p90": 4031,
+        "p99": 10852
+      }
+    },
+    "occurrence_weighted": {
+      "single": {
+        "n": 1712051,
+        "mean": 1820.863911180216,
+        "median": 1213.0,
+        "p10": 232,
+        "p25": 542,
+        "p75": 2269,
+        "p90": 3860,
+        "p99": 10970
+      },
+      "reused": {
+        "n": 2085066,
+        "mean": 2021.4484999515603,
+        "median": 1507.0,
+        "p10": 309,
+        "p25": 625,
+        "p75": 2645,
+        "p90": 4078,
+        "p99": 10653
+      }
+    },
+    "repository_weighted": {
+      "single": {
+        "n": 1571893,
+        "mean": 1815.6511378319008,
+        "median": 1206.0,
+        "p10": 234,
+        "p25": 541,
+        "p75": 2258,
+        "p90": 3849,
+        "p99": 10936
+      },
+      "reused": {
+        "n": 1555249,
+        "mean": 2023.4141394722003,
+        "median": 1490.0,
+        "p10": 305,
+        "p25": 612,
+        "p75": 2642,
+        "p90": 4099,
+        "p99": 10867
+      }
+    }
+  },
+  "headings": {
+    "cliffs_delta_reused_vs_single": 0.14091856648160656,
+    "content_weighted": {
+      "single": {
+        "n": 1571893,
+        "mean": 13.358170689735243,
+        "median": 11.0,
+        "p10": 3,
+        "p25": 6,
+        "p75": 17,
+        "p90": 26,
+        "p99": 56
+      },
+      "reused": {
+        "n": 306088,
+        "mean": 15.594904079872455,
+        "median": 12.0,
+        "p10": 5,
+        "p25": 8,
+        "p75": 20,
+        "p90": 31,
+        "p99": 60
+      }
+    },
+    "occurrence_weighted": {
+      "single": {
+        "n": 1712051,
+        "mean": 13.461090820308508,
+        "median": 11.0,
+        "p10": 3,
+        "p25": 6,
+        "p75": 17,
+        "p90": 27,
+        "p99": 57
+      },
+      "reused": {
+        "n": 2085066,
+        "mean": 17.598884160021793,
+        "median": 14.0,
+        "p10": 5,
+        "p25": 9,
+        "p75": 23,
+        "p90": 34,
+        "p99": 65
+      }
+    },
+    "repository_weighted": {
+      "single": {
+        "n": 1571893,
+        "mean": 13.358170689735243,
+        "median": 11.0,
+        "p10": 3,
+        "p25": 6,
+        "p75": 17,
+        "p90": 26,
+        "p99": 56
+      },
+      "reused": {
+        "n": 1555249,
+        "mean": 17.297843625040105,
+        "median": 14.0,
+        "p10": 5,
+        "p25": 9,
+        "p75": 23,
+        "p90": 34,
+        "p99": 64
+      }
+    }
+  },
+  "notes": {
+    "unit": "distinct content hash",
+    "delta_direction": "reused compared with single",
+    "quantiles": "nearest-rank, except median",
+    "weighted_interpretation": "Occurrence and repository weights measure dataset representation, not verified agent loads."
+  }
+}
