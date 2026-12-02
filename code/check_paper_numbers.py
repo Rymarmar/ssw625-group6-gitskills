@@ -191,6 +191,67 @@ for q, printed in [("Q1", "0.62"), ("Q2", "0.91"), ("Q3", "0.62")]:
     k = float(re.search(rf"{q}\s+all 50\s+50\s+[0-9.]+\s+([0-9.]+)", agree).group(1))
     check(f"Table 1 caption: kappa {q}", printed, k, 2, stored=True)
 
+# ---------------- Table 2 additions (Phase 4): task categories and group F ----------------
+top = pd.read_csv(FULL / "manual_top20_final.csv")
+grp = pd.concat([fin.assign(gg=g), top.assign(gg="F")], ignore_index=True)
+cnt = lambda q, code, x: int(((grp[q] == code) & (grp.gg == x)).sum())
+table2 = {("Q1", "general"): "19 17 5 20", ("Q1", "project-specific"): "1 3 5 0",
+          ("Q2", "frontend"): "4 3 0 1", ("Q2", "backend"): "1 3 2 2", ("Q2", "devops"): "2 6 1 0",
+          ("Q2", "testing"): "5 0 3 4", ("Q2", "docs"): "0 1 0 6", ("Q2", "data-ml"): "0 1 1 0",
+          ("Q2", "agent-meta"): "4 3 2 3", ("Q2", "domain"): "2 2 1 0", ("Q2", "other"): "2 1 0 4",
+          ("Q3", "collection/mirror"): "12 13 3 4", ("Q3", "independent adoption"): "5 2 0 1",
+          ("Q3", "multi-agent install"): "2 2 0 15", ("Q3", "template/scaffold"): "1 1 4 0",
+          ("Q3", "same-owner copy"): "0 2 0 0"}
+for (q, code), printed in table2.items():
+    got = " ".join(str(cnt(q, code, x)) for x in "ABCF")
+    results.append(("PASS" if got == printed else "FAIL", f"Table 2: {code} (A B C F)", printed, got, got))
+check("Table 2 caption: placement kappa groups A+B", "0.55",
+      float(re.search(r"Q3\s+groups A\+B\s+40\s+[0-9.]+\s+([0-9.]+)", agree).group(1)), 2, stored=True)
+check("Internal validity: placement agreement groups A+B 75%", "75",
+      float(re.search(r"Q3\s+groups A\+B\s+40\s+([0-9.]+)", agree).group(1)), 0, stored=True)
+agree_f = (FULL / "manual_top20_agreement.txt").read_text()
+check("Table 2 caption: F skill type agreement 100%", "100",
+      float(re.search(r"Q1\s+all 20\s+20\s+([0-9.]+)", agree_f).group(1)), 0, stored=True)
+for q, printed in [("Q2", "0.81"), ("Q3", "0.68")]:
+    k = float(re.search(rf"{q}\s+all 20\s+20\s+[0-9.]+\s+([0-9.]+)", agree_f).group(1))
+    check(f"Table 2 caption: F kappa {q}", printed, k, 2, stored=True)
+check("Synthesize F: max multi-agent share 13.3%", "13.3", top.pct_multi_agent.max(), 1, stored=True)
+check("Synthesize F: max collection-keyword share 10.3%", "10.3", top.pct_collection_kw.max(), 1, stored=True)
+
+# ---------------- RQ1 interpretation paragraph (Phase 4) ----------------
+check("Interpretation: 16.3% of contents are cross-repository", "16.3",
+      pct(t1.loc["all"].contents_in_2plus_repos, t1.loc["all"].distinct_contents), 1)
+check("Interpretation: slack-gif-creator in 469 repositories", "469",
+      int(t4.loc[t4.name == "slack-gif-creator", "n_repos"].iloc[0]), 0)
+check("Interpretation: 13 of top 20 match Anthropic skills (coder notes)", "13",
+      int(pd.read_csv(FULL / "manual_top20_coder1.csv").notes.str.contains("anthropics/skills").sum()), 0)
+check("Interpretation: 5 of top 20 match superpowers (coder notes)", "5",
+      int(pd.read_csv(FULL / "manual_top20_coder1.csv").notes.str.contains("obra/superpowers").sum()), 0)
+lb = (FULL / "location_bundles.txt").read_text()
+big = re.search(r"repos with 50\+ SKILL.md\s+(\d+)\s+([0-9.]+)\s+([0-9.]+)\s+([0-9.]+)\s+([0-9.]+)", lb)
+rest = re.search(r"other repos\s+\d+\s+([0-9.]+)\s+([0-9.]+)\s+([0-9.]+)\s+([0-9.]+)", lb)
+check("Interpretation: big repos, 'other' share 44.1%", "44.1", float(big.group(4)), 1, stored=True)
+check("Interpretation: other repos, 'other' share 18.0%", "18.0", float(rest.group(3)), 1, stored=True)
+check("Interpretation: big repos, cross-repo 66.4%", "66.4", float(big.group(5)), 1, stored=True)
+check("Interpretation: other repos, cross-repo 34.0%", "34.0", float(rest.group(4)), 1, stored=True)
+check("Interpretation: location_bundles covers all files", str(int(t1.loc["all"].occurrences)),
+      int(big.group(1)) + int(re.search(r"other repos\s+(\d+)", lb).group(1)), 0)
+check("Interpretation: big repos hold 81.7% of 'other' files", "81.7",
+      float(re.search(r"SKILL.md files: ([0-9.]+)%", lb).group(1)), 1, stored=True)
+
+# ---------------- placement rule check (Phase 4, code/rq1_placement_check.py) ----------------
+pr = pd.read_csv(FULL / "placement_rules.csv").set_index("rule")
+check("Placement: path rule finds 13 of 25", "13", pr.loc["path_rule", "coll_found_of_25"], 0)
+check("Placement: name rule finds 20 of 25", "20", pr.loc["name_rule", "coll_found_of_25"], 0)
+check("Placement: name rule flags 8 of 15 others", "8", pr.loc["name_rule", "other_found_of_15"], 0)
+check("Placement: size-50 rule flags 13 of 15 others", "13", pr.loc["name+size50", "other_found_of_15"], 0)
+check("Placement: size-50 rule covers 64.8% of files", "64.8", pr.loc["name+size50", "pct_all_files"], 1, stored=True)
+check("Placement: 29.9% of copies of the 25 contents", "29.9", pr.loc["name_rule", "coll_mean_pct_copies"], 1, stored=True)
+check("Placement: name rule, all files 9.1%", "9.1", pr.loc["name_rule", "pct_all_files"], 1, stored=True)
+check("Placement: name rule, top-100 files 5.0%", "5.0", pr.loc["name_rule", "pct_top100_files"], 1, stored=True)
+check("Placement: path rule, all files 5.4%", "5.4", pr.loc["path_rule", "pct_all_files"], 1, stored=True)
+check("Placement: path rule, top-100 files 3.4%", "3.4", pr.loc["path_rule", "pct_top100_files"], 1, stored=True)
+
 # ---------------- report ----------------
 width = max(len(r[1]) for r in results)
 for status, where, printed, expected, _ in results:

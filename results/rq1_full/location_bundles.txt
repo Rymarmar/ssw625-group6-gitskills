@@ -1,0 +1,5 @@
+Input: data/occ.parquet (full dataset, built with rq1_reuse.py fetch; run in Colab)
+                  repos   files  pct_canonical  pct_skills_dir  pct_other  pct_cross_repo
+repos with 50+ SKILL.md 2448580            4.4            51.5       44.1            66.4
+            other repos 1348537           19.7            62.4       18.0            34.0
+Share of 'other' files that are in repos with 50+ SKILL.md files: 81.7%

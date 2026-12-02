@@ -60,8 +60,8 @@ for j,c in enumerate(cols):
         ax.add_patch(Rectangle((tx+1+j*cw,ty+th-3.3-(i+1)*2.1),cw,2.1,fc=CELL if (i+j)%2==0 else "white",ec=K,lw=0.4))
 label(tx+tw/2,ty-1.0,"Per-content Table")
 arrow([(53,49),(58,49)],color=RED)
-rbox(79,43.5,16,11,"Stratified Sampling\n(public sample)\n20 top reused\n20 cross-repo\n10 single-repo",fs=6.2)
-arrow([(73,49),(79,49)],color=BLUE)
+rbox(78.5,42.5,17,13,"Content Selection\nPublic sample:\nA 20 top reused\nB 20 cross-repo\nC 10 single-repo\nFull dataset:\nF 20 top reused",fs=5.9)
+arrow([(73,49),(78.5,49)],color=BLUE)
 
 # ================= RQ2 =================
 region(2,2,29,29.5,"RQ2: Complexity",right=True)
@@ -73,14 +73,14 @@ for i,(t,n) in enumerate([("single","1,571,893"),("reused","306,088")]):
     ax.text(7,yy+1.8,f"{t}\n{n}",ha="center",va="center",fontsize=5.4,weight="bold",linespacing=1.05)
 label(7,9.1,"Reuse\nGroups",fs=6.3)
 qx=13.5; qw=10
-rbox(qx,21,qw,4.6,"Structure\n(length, headings)",fs=5.8)
+rbox(qx,21,qw,4.6,"Structure\n(length, headings,\nreference files)",fs=5.4)
 rbox(qx,13.6,qw,4.6,"Token Count\n(cl100k_base)",fs=5.8)
 rbox(qx,6.2,qw,4.6,"Repeated\nBlocks",fs=5.8)
 for yy in (23.3,8.5): arrow([(10.5,16),(11.9,16),(11.9,yy),(qx,yy)])
 arrow([(10.5,16),(qx,16)])
 box(25.5,6.2,4,19.4,"RQ2 Results",fc=LILAC,rot=90)
 for yy in (23.3,15.9,8.5): arrow([(qx+qw,yy),(25.5,yy)])
-ax.text(14.8,3.6,"compare medians, %",fontsize=5.6,style="italic",ha="center",va="center")
+ax.text(14.8,3.6,"medians, %, Cliff's delta, weighted",fontsize=5.4,style="italic",ha="center",va="center")
 
 # ================= RQ1 =================
 region(34,2,37,29.5,"RQ1: Exact Reuse",right=True)
@@ -103,7 +103,7 @@ for yy in (23.3,15.9,8.5):
 # ================= Manual Analysis =================
 region(74,2,24,29.5,"Manual Analysis")
 ax.add_patch(Rectangle((75.5,3.5),21,22.3,fc="none",ec=TEAL,lw=0.9,ls=(0,(4,2.5))))
-label(84.5,25.2,"Coding of 50 groups",fs=6.3)
+label(84.5,25.2,"Coding of 70 contents",fs=6.3)
 rbox(78.5,17.3,10.5,4.3,"Explore")
 rbox(78.5,10.6,10.5,4.3,"Analyze",fc=YEL)
 rbox(78.5,4.6,10.5,4.3,"Synthesize")
@@ -117,8 +117,8 @@ arrow([(41.25,33),(7,33),(7,22)],color=RED)
 
 ax.text(53,33.4,"reuse counts",fontsize=6.3,weight="bold",ha="center",va="bottom")
 # blue: sampling -> manual analysis
-arrow([(93.5,43.5),(93.5,25.8)],color=BLUE)
-ax.text(92.8,33.4,"50 groups",fontsize=6.3,weight="bold",ha="right",va="center")
+arrow([(93.5,42.5),(93.5,25.8)],color=BLUE)
+ax.text(92.8,33.4,"70 contents",fontsize=6.3,weight="bold",ha="right",va="center")
 # manual -> RQ1 results
 arrow([(78.5,6.75),(69.5,6.75)],color=BLUE)
 ax.text(74,8.2,"placement\npatterns",fontsize=5.8,weight="bold",ha="center",va="bottom",linespacing=1.0,bbox=dict(fc="white",ec="none",pad=0.4),zorder=6)
