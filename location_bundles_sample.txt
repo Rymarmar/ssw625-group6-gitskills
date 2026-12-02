@@ -1,5 +1,0 @@
-Input: data/occ.parquet (public sample, built with rq1_reuse.py sample)
-                  repos  files  pct_canonical  pct_skills_dir  pct_other  pct_cross_repo
-repos with 50+ SKILL.md  10048            0.1            26.8       73.1            81.6
-            other repos  19738           11.9            61.8       26.3            54.0
-Share of 'other' files that are in repos with 50+ SKILL.md files: 58.6%

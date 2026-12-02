@@ -1,5 +1,0 @@
-question subset  n  pct_agree  cohen_kappa
-      Q1 all 20 20      100.0          NaN
-      Q2 all 20 20       85.0         0.81
-      Q3 all 20 20       85.0         0.68
-5 contents with at least one disagreement -> results/rq1_full/manual_top20_disagreements.csv
